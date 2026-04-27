@@ -1,0 +1,4 @@
+windsurf/
+.env
+.vscode/
+  settings.json
